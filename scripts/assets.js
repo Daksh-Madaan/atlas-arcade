@@ -20,7 +20,7 @@ export async function files(built = false) {
     "assets/fonts/Instrument-Serif-OFL.txt",
     "assets/fonts/Inter-OFL.txt",
     "assets/fonts/JetBrains-Mono-OFL.txt",
-    "src/app.js",
+    "src/arcade.js",
     "src/flags.js",
     "data/atlas.js",
     "src/words.js",

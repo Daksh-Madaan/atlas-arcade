@@ -9,7 +9,7 @@
     "preview": "node scripts/server.js --dist",
     "test": "node tests/test.js",
     "test:browser": "node tests/browser-test.js",
-    "format": "prettier --write src/app.js src/flags.js src/finale.js src/effects.js src/numbers.js src/word-globe.js src/words.js scripts/assets.js scripts/build.js scripts/server.js tests/test.js tests/browser-test.js index.html src/style.css assets/fonts/fonts.css package.json vercel.json"
+    "format": "prettier --write src/arcade.js src/flags.js src/finale.js src/effects.js src/numbers.js src/word-globe.js src/words.js scripts/assets.js scripts/build.js scripts/server.js tests/test.js tests/browser-test.js index.html src/style.css assets/fonts/fonts.css package.json vercel.json"
   },
   "devDependencies": {
     "playwright-core": "1.56.1",

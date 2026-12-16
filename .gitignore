@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+*.log
+*.tmp
+*.tmp.*
+*.tmp/
+check-reveal.html
+speech/*.wav
+alpine.png
+flag-workshop.png
+shape-shift.png
+india.js
+world-texture.js

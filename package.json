@@ -1,0 +1,22 @@
+{
+  "name": "atlas-arcade",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node build.js",
+    "preview": "node server.js --dist",
+    "test": "node test.js",
+    "test:browser": "node browser-test.js",
+    "format": "prettier --write app.js flags.js finale.js effects.js numbers.js word-globe.js words.js assets.js build.js server.js test.js browser-test.js index.html style.css fonts.css package.json vercel.json"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1",
+    "prettier": "3.6.2",
+    "sharp": "0.34.5"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

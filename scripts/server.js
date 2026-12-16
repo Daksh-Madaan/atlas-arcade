@@ -44,7 +44,7 @@ export async function createServer(built = false) {
     }
   });
 }
-if (process.argv[1] === join(root, "server.js")) {
+if (process.argv[1] === join(root, "scripts/server.js")) {
   const server = await createServer(process.argv.includes("--dist"));
   server.listen(Number(process.env.PORT || 5173), "127.0.0.1", () =>
     console.log("Atlas Arcade at http://localhost:" + server.address().port),

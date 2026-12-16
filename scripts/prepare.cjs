@@ -53,6 +53,6 @@ for(const p of polys.filter(p=>selected.has(p.code))){
  out.push({id:p.code,name:p.name,continent:p.continent,tier:easy.includes(p.code)?0:medium.includes(p.code)?1:hard.includes(p.code)?2:3,path:active.map(r=>path(r,false)).join(''),edges,lon:+ref.toFixed(3),lat:+lat.toFixed(3)});
 }
 if(out.length!==195)throw Error('Missing '+[...selected].filter(id=>!out.some(c=>c.id===id)));
-fs.writeFileSync('countries.js','// Natural Earth 1:10m, India viewpoint. Main landmass and nearby islands.\nconst countries = '+JSON.stringify(out)+';\n');
+fs.writeFileSync('data/countries.js','// Natural Earth 1:10m, India viewpoint. Main landmass and nearby islands.\nconst countries = '+JSON.stringify(out)+';\n');
 
 

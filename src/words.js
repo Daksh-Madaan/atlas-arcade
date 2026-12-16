@@ -59,7 +59,7 @@ function hearWord() {
   }
   const s = wordRun,
     button = document.querySelector("#hear-word");
-  const clip = new Audio("speech/t-" + s.place.phrases[s.line][2] + ".mp3");
+  const clip = new Audio("assets/speech/t-" + s.place.phrases[s.line][2] + ".mp3");
   wordClip = clip;
   setWordDucking(true);
   button.textContent = "■ Stop";

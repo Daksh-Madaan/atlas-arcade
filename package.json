@@ -3,13 +3,13 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node server.js",
-    "start": "node server.js",
-    "build": "node build.js",
-    "preview": "node server.js --dist",
-    "test": "node test.js",
-    "test:browser": "node browser-test.js",
-    "format": "prettier --write app.js flags.js finale.js effects.js numbers.js word-globe.js words.js assets.js build.js server.js test.js browser-test.js index.html style.css fonts.css package.json vercel.json"
+    "dev": "node scripts/server.js",
+    "start": "node scripts/server.js",
+    "build": "node scripts/build.js",
+    "preview": "node scripts/server.js --dist",
+    "test": "node tests/test.js",
+    "test:browser": "node tests/browser-test.js",
+    "format": "prettier --write src/app.js src/flags.js src/finale.js src/effects.js src/numbers.js src/word-globe.js src/words.js scripts/assets.js scripts/build.js scripts/server.js tests/test.js tests/browser-test.js index.html src/style.css assets/fonts/fonts.css package.json vercel.json"
   },
   "devDependencies": {
     "playwright-core": "1.56.1",

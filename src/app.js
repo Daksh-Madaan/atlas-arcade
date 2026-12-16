@@ -18,7 +18,7 @@ function library() {
   main.innerHTML =
     '<div class="shelf"><section class="hero"><div class="hero-copy"><div class="label">Country guessing game</div><h1>Which Way,<br><em>World?</em></h1><p>A country piece takes a tumble. Can you recognise it upside down?</p><a class="primary" href="#play">Let’s play <span>' +
     uiIcon("play") +
-    '</span></a></div><img src="globe.png" alt="A wooden globe with chunky continents and a paper plane looping around it"></section><section class="hero flag-box"><div class="hero-copy"><div class="label">Flag assembly puzzle</div><h1>Flag <em>Fix-Up</em></h1><p>The country is right. Its flag is in pieces. Swap stripes and slide symbols back where they belong.</p><a class="primary" href="#flags">Fix a flag <span>' +
+    '</span></a></div><img src="assets/images/globe.png" alt="A wooden globe with chunky continents and a paper plane looping around it"></section><section class="hero flag-box"><div class="hero-copy"><div class="label">Flag assembly puzzle</div><h1>Flag <em>Fix-Up</em></h1><p>The country is right. Its flag is in pieces. Swap stripes and slide symbols back where they belong.</p><a class="primary" href="#flags">Fix a flag <span>' +
     uiIcon("flag") +
     '</span></a></div><div class="flag-art" role="img" aria-label="Wooden flag tiles showing France, Ghana and Japan"><div class="mini tile-fr"></div><div class="mini tile-jp"><i></i></div><div class="mini tile-gh"><i></i></div></div></section>' +
     wordsCard +
@@ -151,7 +151,7 @@ function backdrop(r) {
   const frame = scenes.indexOf(r.id);
   if (frame >= 0)
     return (
-      "background-image:url(landscapes.png);background-size:300% 200%;background-position:" +
+      "background-image:url(assets/images/landscapes.png);background-size:300% 200%;background-position:" +
       (frame % 3) * 50 +
       "% " +
       Math.floor(frame / 3) * 100 +
@@ -160,7 +160,7 @@ function backdrop(r) {
   const x = (r.lon + 180) / 360,
     y = (90 - r.lat) / 180;
   return (
-    "background-image:url(earth.jpg);background-size:2400% 2400%;background-position:" +
+    "background-image:url(assets/images/earth.jpg);background-size:2400% 2400%;background-position:" +
     ((24 * x - 0.5) / 23) * 100 +
     "% " +
     ((24 * y - 0.5) / 23) * 100 +
@@ -410,9 +410,9 @@ function game(burst = false) {
 }
 
 const gameFiles = new Map([
-  ["#play", ["countries.js", "facts.js"]],
-  ["#numbers", ["countries.js", "number-data.js", "atlas.js"]],
-  ["#words", ["atlas.js", "word-deck.js"]],
+  ["#play", ["data/countries.js", "data/facts.js"]],
+  ["#numbers", ["data/countries.js", "data/number-data.js", "data/atlas.js"]],
+  ["#words", ["data/atlas.js", "data/word-deck.js"]],
 ]);
 const datasets = new Map();
 function loadData(file) {

@@ -34,9 +34,9 @@ For any other static host, upload only the contents of dist after building. Keep
 
 ## Assets and permissions
 
-- Keep credits.html, numbers-credits.html, pennants/LICENSE.txt and the font licences with the release.
-- Sixteen of the 28 speech recordings are marked CC BY-NC or CC BY-NC-ND. Check the individual entries in credits.html before monetising. Replace restricted recordings or obtain suitable permission for commercial use.
+- Keep docs/credits.html, docs/numbers-credits.html, assets/pennants/LICENSE.txt and the font licences with the release.
+- Sixteen of the 28 speech recordings are marked CC BY-NC or CC BY-NC-ND. Check the individual entries in docs/credits.html before monetising. Replace restricted recordings or obtain suitable permission for commercial use.
 - The runtime uses local fonts, maps, audio and flags. The build creates WebP copies of the three active raster images and leaves their originals intact.
-- assets.js defines the public files. Changes to an audio ID in word-deck.js must be accompanied by the matching MP3 and credit.
-- The map data already ships with the project. prepare.cjs is an optional offline utility for regenerating country paths from Natural Earth shapefiles.
+- scripts/assets.js defines the public files. Changes to an audio ID in data/word-deck.js must be accompanied by the matching MP3 and credit.
+- The map data already ships with the project. scripts/prepare.cjs is an optional offline utility for regenerating country paths from Natural Earth shapefiles.
 - Keep temporary downloads, local experiments and prior assets outside the deployment. The ignore files exclude known leftovers from source control and deployment.

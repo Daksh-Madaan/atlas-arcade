@@ -30,10 +30,10 @@ for (const name of await files()) {
   await mkdir(dirname(dest), { recursive: true });
   if (pictures.includes(name)) {
     const image = sharp(source);
-    if (name === "globe.png")
+    if (name === "assets/images/globe.png")
       image.resize({ width: 1280, withoutEnlargement: true });
     await image.webp({ quality: 86 }).toFile(dest);
-  } else if (name === "app.js") {
+  } else if (name === "src/app.js") {
     let app = await readFile(source, "utf8");
     for (const picture of pictures)
       app = app.replaceAll(picture, webp(picture));

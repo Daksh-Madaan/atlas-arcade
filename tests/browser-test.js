@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { chromium } from "playwright-core";
-import { createServer } from "./server.js";
+import { createServer } from "../scripts/server.js";
 import { once } from "node:events";
 const server = await createServer(true);
 server.listen(0, "127.0.0.1");
@@ -28,6 +28,22 @@ try {
       if (r.status() >= 400) errors.push(r.url());
     });
     await page.goto(url);
+    const fontsLoaded = await page.evaluate(async () => {
+      const fonts = [
+        '400 32px "Instrument Serif"',
+        'italic 400 32px "Instrument Serif"',
+        "500 16px Inter",
+        '400 12px "JetBrains Mono"',
+      ];
+      const loaded = await Promise.all(
+        fonts.map((font) => document.fonts.load(font)),
+      );
+      return loaded.every(
+        (faces) =>
+          faces.length && faces.every((face) => face.status === "loaded"),
+      );
+    });
+    assert.ok(fontsLoaded, "Shelf fonts loaded");
     assert.equal(await page.locator(".shelf .hero").count(), 4);
     assert.equal(await page.evaluate(() => typeof countries), "undefined");
     const visit = async (hash, selector) => {

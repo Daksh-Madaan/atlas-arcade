@@ -315,7 +315,7 @@ function openNumbers() {
     q = s.q;
   main.innerHTML = `<section class="field count-game"><div class="fieldtop"><a class="back" href="#" aria-label="Game shelf">${uiIcon("back")} <span>Shelf</span></a><h1>Count <em>Me In!</em></h1><div class="hud"><span>Round<b>${s.round}</b></span><span>Score<b id="count-score">${s.score}</b></span></div></div>
  <div class="count-board">${strikeBar(s.misses)}${warmthBar()}<div class="count-stage">${countMap(c)}<article class="count-note">
- <div class="count-place"><img src="pennants/${c.id}.svg" alt="Flag of ${c.name}"><div><small>${c.continent}</small><h2>${c.name}</h2></div></div>
+ <div class="count-place"><img src="assets/pennants/${c.id}.svg" alt="Flag of ${c.name}"><div><small>${c.continent}</small><h2>${c.name}</h2></div></div>
  <small>${q.kind}</small><p>${q.text}</p><b class="count-margin">${q.margin ? "Within ±" + q.margin + "% counts" : "Within ±1 counts"}</b></article></div></div>
  <div class="dock"><form><div class="entry"><input aria-label="Your estimate" placeholder="${q.kind === "Head count" ? "People, e.g. 12M" : q.kind === "High point" ? "Height in metres" : q.kind === "Map scale" ? "Area in km²" : "Your guess"}" maxlength="24" inputmode="decimal" autocomplete="off" required></div><button class="primary">Guess ${uiIcon("check")}</button></form><small role="status"></small></div></section>`;
   locateNumber(c);
